@@ -10,6 +10,7 @@ public class SceneSetup : MonoBehaviour
     public bool isTriggerOnLoad;
     public ToTrigger triggerOnLoad;
     public string optionalSceneNameForMenu = "default";
+    [SerializeField] SceneCombination sceneComboForReferenceOnly;
 
     private void OnDisable()
     {

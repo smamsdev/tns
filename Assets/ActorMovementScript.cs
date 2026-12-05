@@ -17,11 +17,6 @@ public class ActorMovementScript : MovementScript
             descendingFactor = 1;
     }
 
-    private void Start()
-    {
-        rigidBody2d.bodyType = RigidbodyType2D.Dynamic;
-    }
-
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.I))
